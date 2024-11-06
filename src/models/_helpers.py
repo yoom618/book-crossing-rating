@@ -102,11 +102,11 @@ class FMLayer_Sparse(nn.Module):
 # 기본적인 형태의 MLP를 구현합니다.
 # 사용되는 모델 : DeepFM, Image_DeepFM, Text_DeepFM, WDN, DCN, NCF
 class MLP_Base(nn.Module):
-    def __init__(self, input_dim, hidden_dims, 
+    def __init__(self, input_dim, embed_dims, 
                  batchnorm=True, dropout=0.2, output_layer=False):
         super().__init__()
         self.mlp = nn.Sequential()
-        for idx, embed_dim in enumerate(hidden_dims):
+        for idx, embed_dim in enumerate(embed_dims):
             self.mlp.add_module(f'linear{idx}', nn.Linear(input_dim, embed_dim))
             if batchnorm:
                 self.mlp.add_module(f'batchnorm{idx}', nn.BatchNorm1d(embed_dim))
