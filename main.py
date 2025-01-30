@@ -11,7 +11,7 @@ from src.train import train, test
 import src.models as model_module
 
 
-def main(args, wandb=None):
+def main(args):
     Setting.seed_everything(args.seed)
 
     ######################## LOAD DATA
@@ -81,7 +81,6 @@ if __name__ == "__main__":
     
 
     arg = parser.add_argument
-    str2dict = lambda x: {k:int(v) for k,v in (i.split(':') for i in x.split(','))}
 
     # add basic arguments (no default value)
     arg('--config', '-c', '--c', type=str, 
