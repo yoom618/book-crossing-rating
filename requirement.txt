@@ -1,7 +1,0 @@
-pandas
-scikit-learn
-torch
-torchvision
-transformers
-omegaconf
-wandb

@@ -13,7 +13,7 @@ python main.py  -c config/config_baseline.yaml  -m Text_FM  -w True  -r Text_FM_
 python main.py  -c config/config_baseline.yaml  -m Text_DeepFM  -w True  -r Text_DeepFM_baseline
 
 
-######## 추가 베이스라인 실행 스크립트 ########
+# ####### 추가 베이스라인 실행 스크립트 ########
 # # 학습 없이 저장된 모델을 불러와 추론만 하고자 할 경우
 # # 예) 저장된 파일명이 20240827_035641_Image_DeepFM_best.pt이고, 
 # #     configuration이 saved/log/20240827_035641_Image_DeepFM/config.yaml에 저장되었다면,
