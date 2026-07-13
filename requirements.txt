@@ -1,6 +1,6 @@
 pandas
 scikit-learn
-transformers==4.54.1
+transformers==5.5.0
 omegaconf
 wandb
 nltk
